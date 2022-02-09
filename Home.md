@@ -5,8 +5,7 @@
 - [🎨 Ontwerp]()
 - [🔨 Bouwen]()
 - [✨ Testen]()
-- [🎁 Presentatie]()
 
 🧭 Navigeer door deze repository heen.
 - [💻 Code](https://github.com/JustinLung/connect-your-tribe-fdnd-visitekaartje)
-- [🛑 Issues]()
+- [🛑 Issues](https://github.com/JustinLung/connect-your-tribe-fdnd-visitekaartje/issues)
