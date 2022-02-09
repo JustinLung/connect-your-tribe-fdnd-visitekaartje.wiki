@@ -8,5 +8,5 @@
 - [🎁 Presentatie]()
 
 🧭 Navigeer door deze repository heen.
-- [💻 Code]()
+- [💻 Code](https://github.com/JustinLung/connect-your-tribe-fdnd-visitekaartje)
 - [🛑 Issues]()
