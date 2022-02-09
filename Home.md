@@ -2,7 +2,7 @@
 
 🧭 Navigeer door deze wiki heen.
 - [👀 Analyse]()
-- [🎨 Ontwerp]()
+- [🎨 Ontwerp](https://github.com/JustinLung/connect-your-tribe-fdnd-visitekaartje/wiki/%F0%9F%8E%A8-Ontwerp)
 - [🔨 Bouwen]()
 - [✨ Testen]()
 
