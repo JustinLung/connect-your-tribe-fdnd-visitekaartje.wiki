@@ -7,10 +7,7 @@ Tijdens het bouwen van dit project heb ik één ding in mijn achterhoofd gehoude
 [Tribe API](https://tribe.api.fdnd.nl/) is ontwikkelt door docenten van FDND en CMD Minor Web met daarin de gegevens van studenten van deze 2 opleidingen. Om de gegevens van de tribe api te gebruiken voor mijn visitekaartje, heb ik eerste API gefetched.
 
 ```
-js
-
 const req = await fetch(`${API_URL}/member`);
-
 ```
 
 ## ⛈ Thunder Client
