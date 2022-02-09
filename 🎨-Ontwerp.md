@@ -6,6 +6,7 @@ Als eerst had ik een papieren schets gemaakt van mijn visitekaartje.
 
 ## 🦾 Figma Prototype
 Vervolgens heb ik mijn schets in Figma uitgewerkt.
+[Figma Prototype](https://www.figma.com/file/JpXh13Bwjt9hY2DOHIHytz/Untitled)
 <img width=800 src="https://github.com/JustinLung/connect-your-tribe-fdnd-visitekaartje/blob/main/docs/figma-image.png?raw=true" alt="Figma prototype" />
 
 Na de ontwerp fase, ben ik vervolgens verder gegaan naar de bouwfase. 
