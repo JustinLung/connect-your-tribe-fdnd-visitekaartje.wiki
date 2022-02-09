@@ -8,7 +8,9 @@ Tijdens het bouwen van dit project heb ik één ding in mijn achterhoofd gehoude
 
 ```
 js
+
 const req = await fetch(`${API_URL}/member`);
+
 ```
 
 ## ⛈ Thunder Client
